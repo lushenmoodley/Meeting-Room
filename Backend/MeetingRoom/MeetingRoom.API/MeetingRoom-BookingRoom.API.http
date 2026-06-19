@@ -1,0 +1,34 @@
+@MeetingRoom.API_HostAddress = http://localhost:5253/api/bookingroom
+
+POST {{MeetingRoom.API_HostAddress}}
+Content-Type: application/json
+
+{
+  "name": "Board Room",
+  "capacity": 20
+}
+
+###
+
+GET {{MeetingRoom.API_HostAddress}}/019EC564-AA93-798E-B3FE-815BD851D9EA
+Accept: application/json
+
+###
+
+GET {{MeetingRoom.API_HostAddress}}
+Accept: application/json
+
+###
+
+PUT {{MeetingRoom.API_HostAddress}}/019EC5A1-C690-7E41-88FE-33850342C945
+Content-Type: application/json
+{
+  "name": "Board Room3",
+  "capacity": 20
+}
+
+
+###
+
+Delete {{MeetingRoom.API_HostAddress}}/019EC564-AA93-798E-B3FE-815BD851D9EA
+Accept: application/json

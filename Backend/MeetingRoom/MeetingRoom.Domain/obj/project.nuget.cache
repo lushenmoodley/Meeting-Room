@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "0tFyd2jjsVc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.Domain\\MeetingRoom.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lushe\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.5\\microsoft.windowsdesktop.app.ref.10.0.5.nupkg.sha512",
+    "C:\\Users\\lushe\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.5\\microsoft.netcore.app.ref.10.0.5.nupkg.sha512",
+    "C:\\Users\\lushe\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.5\\microsoft.aspnetcore.app.ref.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

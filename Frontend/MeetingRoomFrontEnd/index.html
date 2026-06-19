@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Room</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+<body>
+
+<div id="app" class="container">
+    <h3 class="d-flex justify-content-center">
+        Meeting Room
+    </h3>
+
+    <nav class="navbar navbar-expand-sm bg-light">
+        <ul class="navbar-nav">
+            <li class="nav-item m-1">
+                <router-link
+                    class="btn btn-light btn-outline-primary"
+                    to="/home">
+                    Home
+                </router-link>
+            </li>
+
+            <li class="nav-item m-1">
+                <router-link
+                    class="btn btn-light btn-outline-primary"
+                    to="/meeting">
+                    Meeting
+                </router-link>
+            </li>
+
+            <li class="nav-item m-1">
+                <router-link
+                    class="btn btn-light btn-outline-primary"
+                    to="/meetingRoom">
+                    Meeting Room
+                </router-link>
+            </li>
+        </ul>
+    </nav>
+
+    <hr>
+
+    <router-view></router-view>
+</div>
+
+<!-- Vue -->
+<script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+
+<!-- Vue Router -->
+<script src="https://cdn.jsdelivr.net/npm/vue-router@3/dist/vue-router.js"></script>
+
+<!-- Axios MUST load before your JS files -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js"></script>
+
+<!-- Your files -->
+<script src="./variable.js" defer></script>
+<script src="./home.js" defer></script>
+<script src="./meeting.js" defer></script>
+<script src="./meetingRoom.js" defer></script>
+<script src="./app.js" defer></script>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

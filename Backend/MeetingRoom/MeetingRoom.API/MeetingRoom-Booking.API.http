@@ -1,0 +1,35 @@
+@MeetingRoom.API_HostAddress = http://localhost:5253/api/booking
+
+POST {{MeetingRoom.API_HostAddress}}
+Content-Type: application/json
+{
+  "meetingRoomId": "019EC5A1-C690-7E41-88FE-33850342C945",
+  "title": "Sprint Planning",
+  "startTime": "2026-06-16T10:00:00",
+  "endTime": "2026-06-16T11:00:00"
+}
+
+###
+GET {{MeetingRoom.API_HostAddress}}/019ED081-C925-707C-8FAD-01C49431AE6A
+Accept: application/json
+
+###
+GET {{MeetingRoom.API_HostAddress}}
+Accept: application/json
+
+
+###
+PUT {{MeetingRoom.API_HostAddress}}/019ED081-C925-707C-8FAD-01C49431AE6A
+Content-Type: application/json
+{
+  "meetingRoomId": "019EC5A1-C690-7E41-88FE-33850342C945",
+  "title": "Sprint Planning2",
+  "startTime": "2026-06-16T10:00:00",
+  "endTime": "2026-06-16T11:00:00",
+  "bookingStatus":1
+}
+
+###
+
+Delete {{MeetingRoom.API_HostAddress}}/019ED081-C925-707C-8FAD-01C49431AE6A
+Accept: application/json
