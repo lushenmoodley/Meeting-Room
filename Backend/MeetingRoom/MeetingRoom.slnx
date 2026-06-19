@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="MeetingRoom.API/MeetingRoom.API.csproj" Id="1da377f6-5ecc-4d8d-9ce2-0626c36769d4" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="MeetingRoom.Application/MeetingRoom.Application.csproj" Id="8b765b18-aff5-45e6-9d57-53c65ba90b86" />
+    <Project Path="MeetingRoom.Domain/MeetingRoom.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="MeetingRoom.Persistance/MeetingRoom.Persistance.csproj" Id="1a35023f-17ed-49d6-874d-f9d891dbfe5f" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="MeetingRoom.Test/MeetingRoom.Test.csproj" Id="1cdbfb11-9fde-4c34-8e06-af5ed27de845" />
+  </Folder>
+</Solution>

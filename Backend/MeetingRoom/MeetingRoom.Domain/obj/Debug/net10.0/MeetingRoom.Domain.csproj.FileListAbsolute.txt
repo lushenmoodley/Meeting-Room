@@ -1,0 +1,11 @@
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\bin\Debug\net10.0\MeetingRoom.Domain.deps.json
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\bin\Debug\net10.0\MeetingRoom.Domain.dll
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\bin\Debug\net10.0\MeetingRoom.Domain.pdb
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\obj\Debug\net10.0\MeetingRoom.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\obj\Debug\net10.0\MeetingRoom.Domain.AssemblyInfoInputs.cache
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\obj\Debug\net10.0\MeetingRoom.Domain.AssemblyInfo.cs
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\obj\Debug\net10.0\MeetingRoom.Domain.csproj.CoreCompileInputs.cache
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\obj\Debug\net10.0\MeetingRoom.Domain.dll
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\obj\Debug\net10.0\refint\MeetingRoom.Domain.dll
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\obj\Debug\net10.0\MeetingRoom.Domain.pdb
+C:\Users\lushe\OneDrive\Desktop\dvt assessment\MeetingRoom\MeetingRoom.Domain\obj\Debug\net10.0\ref\MeetingRoom.Domain.dll

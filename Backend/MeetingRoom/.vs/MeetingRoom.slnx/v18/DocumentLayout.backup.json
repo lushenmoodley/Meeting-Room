@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|c:\\users\\lushe\\onedrive\\desktop\\dvt assessment\\meetingroom\\meetingroom.api\\meetingroom-bookingroom.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|solutionrelative:meetingroom.api\\meetingroom-bookingroom.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|c:\\users\\lushe\\onedrive\\desktop\\dvt assessment\\meetingroom\\meetingroom.api\\meetingroom-booking.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|solutionrelative:meetingroom.api\\meetingroom-booking.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|c:\\users\\lushe\\onedrive\\desktop\\dvt assessment\\meetingroom\\meetingroom.api\\controllers\\bookingroomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|solutionrelative:meetingroom.api\\controllers\\bookingroomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|c:\\users\\lushe\\onedrive\\desktop\\dvt assessment\\meetingroom\\meetingroom.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|solutionrelative:meetingroom.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|c:\\users\\lushe\\onedrive\\desktop\\dvt assessment\\meetingroom\\meetingroom.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|solutionrelative:meetingroom.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|c:\\users\\lushe\\onedrive\\desktop\\dvt assessment\\meetingroom\\meetingroom.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1DA377F6-5ECC-4D8D-9CE2-0626C36769D4}|MeetingRoom.API\\MeetingRoom.API.csproj|solutionrelative:meetingroom.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A35023F-17ED-49D6-874D-F9D891DBFE5F}|MeetingRoom.Persistance\\MeetingRoom.Persistance.csproj|c:\\users\\lushe\\onedrive\\desktop\\dvt assessment\\meetingroom\\meetingroom.persistance\\configurations\\dentalofficeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A35023F-17ED-49D6-874D-F9D891DBFE5F}|MeetingRoom.Persistance\\MeetingRoom.Persistance.csproj|solutionrelative:meetingroom.persistance\\configurations\\dentalofficeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingRoomController.cs",
+              "DocumentMoniker": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\Controllers\\BookingRoomController.cs",
+              "RelativeDocumentMoniker": "MeetingRoom.API\\Controllers\\BookingRoomController.cs",
+              "ToolTip": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\Controllers\\BookingRoomController.cs",
+              "RelativeToolTip": "MeetingRoom.API\\Controllers\\BookingRoomController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T19:12:10.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\Program.cs",
+              "RelativeDocumentMoniker": "MeetingRoom.API\\Program.cs",
+              "ToolTip": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\Program.cs",
+              "RelativeToolTip": "MeetingRoom.API\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwCcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T16:18:12.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MeetingRoom-BookingRoom.API.http",
+              "DocumentMoniker": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\MeetingRoom-BookingRoom.API.http",
+              "RelativeDocumentMoniker": "MeetingRoom.API\\MeetingRoom-BookingRoom.API.http",
+              "ToolTip": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\MeetingRoom-BookingRoom.API.http",
+              "RelativeToolTip": "MeetingRoom.API\\MeetingRoom-BookingRoom.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-16T14:06:49.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MeetingRoom-Booking.API.http",
+              "DocumentMoniker": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\MeetingRoom-Booking.API.http",
+              "RelativeDocumentMoniker": "MeetingRoom.API\\MeetingRoom-Booking.API.http",
+              "ToolTip": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\MeetingRoom-Booking.API.http",
+              "RelativeToolTip": "MeetingRoom.API\\MeetingRoom-Booking.API.http",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-16T14:05:32.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MeetingRoom.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\appsettings.Development.json",
+              "RelativeToolTip": "MeetingRoom.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-16T14:04:04.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DentalOfficeConfig.cs",
+              "DocumentMoniker": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.Persistance\\Configurations\\DentalOfficeConfig.cs",
+              "RelativeDocumentMoniker": "MeetingRoom.Persistance\\Configurations\\DentalOfficeConfig.cs",
+              "ToolTip": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.Persistance\\Configurations\\DentalOfficeConfig.cs",
+              "RelativeToolTip": "MeetingRoom.Persistance\\Configurations\\DentalOfficeConfig.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T14:03:51.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\appsettings.json",
+              "RelativeDocumentMoniker": "MeetingRoom.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\lushe\\OneDrive\\Desktop\\dvt assessment\\MeetingRoom\\MeetingRoom.API\\appsettings.json",
+              "RelativeToolTip": "MeetingRoom.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-16T14:03:32.45Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

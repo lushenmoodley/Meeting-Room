@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MeetingRoom.Domain/1.0.0": {
+        "runtime": {
+          "MeetingRoom.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MeetingRoom.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
